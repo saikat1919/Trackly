@@ -1,0 +1,19 @@
+[project]
+name = "trackly"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "saikat1919", email = "saikat.saikat411@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.170.4",
+]
+
+[project.scripts]
+trackly = "trackly:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
